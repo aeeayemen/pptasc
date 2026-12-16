@@ -1,0 +1,12 @@
+{
+  "font_name": "Segoe UI",
+  "rtl": true,
+  "mode": "auto",
+  "api_key": "",
+  "ai_provider": "gemini",
+  "ai_model": "gemini-2.5-flash",
+  "ai_base_url": "",
+  "fallback_to_offline": true,
+  "last_input_path": "c:\\Users\\anas\\Desktop\\ppt asc\\باللغتين عربي انجليزي.pptx",
+  "last_output_path": ""
+}
