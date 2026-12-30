@@ -377,8 +377,6 @@ def _enable_dpi_awareness() -> None:
         try:
             import ctypes
 
-import utils.transport
-import utils.session
             ctypes.windll.user32.SetProcessDPIAware()
         except Exception:
             pass
